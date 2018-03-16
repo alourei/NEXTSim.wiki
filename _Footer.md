@@ -1,3 +1,3 @@
 
 ***
-NEXTSim Simulation Package for the NEXT neutron detector
+NEXTSim: Simulation Package for the NEXT neutron detector
