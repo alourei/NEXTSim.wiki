@@ -23,7 +23,7 @@ will clone the GitHub repository to your computer and will create the  NEXTSim f
    
 Generate the Makefile using cMake
 
-    $cmake -DGeant4_DIR </pathToGeant4Instalation/lib/Geant<version>> </pathToNEXTsimSource>
+    $cmake -DGeant4_DIR </pathToGeant4/lib/Geant<version>> </pathToNEXTSimSource>
 
 Compile the code
 
